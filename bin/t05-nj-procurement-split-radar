@@ -1,0 +1,4 @@
+#!/usr/bin/env php
+<?php
+require __DIR__ . '/../src/Gate.php';
+echo DeterminationData\NjSplitRadar\Gate::url($argv[1] ?? 'packagist') . PHP_EOL;
